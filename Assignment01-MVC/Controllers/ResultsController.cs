@@ -23,4 +23,5 @@ public class ResultsController : Controller
     {
         return StatusCode(code);
     }
+
 }
