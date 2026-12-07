@@ -1,0 +1,32 @@
+﻿@model List<Assignment01_MVC.Models.Product>
+
+@{
+    ViewData["Title"] = "Products";
+}
+
+<h1>Product List</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Details</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Name</td>
+                <td>@item.Price</td>
+                <td>
+                    <a href="/Products/Details/@item.Id">Open</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

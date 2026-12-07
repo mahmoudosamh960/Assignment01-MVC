@@ -1,0 +1,13 @@
+﻿@model Assignment01_MVC.Models.Product
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Product Information</h1>
+
+<p>Product ID: @Model.Id</p>
+<p>Product Name: @Model.Name</p>
+<p>Product Price: @Model.Price</p>
+
+<a href="/Products">Return to products</a>
